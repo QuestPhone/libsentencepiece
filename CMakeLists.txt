@@ -13,6 +13,8 @@
 # limitations under the License.!
 
 cmake_minimum_required(VERSION 3.10 FATAL_ERROR)
+add_link_options("LINKER:--build-id=none")
+add_compile_options("-ffile-prefix-map=${CMAKE_CURRENT_SOURCE_DIR}=.")
 file(STRINGS "VERSION.txt" SPM_VERSION)
 message(STATUS "VERSION: ${SPM_VERSION}")
 
